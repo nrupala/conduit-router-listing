@@ -27,8 +27,8 @@ Chain: [Trusting the Router: How Conduit Secures Agent Spend (A Codetopo Teardow
 - **Release log:** [pipavia.com/releases](https://pipavia.com/releases)
 - **Verify a receipt:** [router.pipavia.com/verify](https://router.pipavia.com/verify)
 
-Tools (6): `route_chat` · `list_models` · `get_usage` · `get_receipt` ·
-`verify_receipt` · `get_policy` — each carries a title, a plain
+Tools (7): `route_chat` · `route_and_prove` · `list_models` · `get_usage` ·
+`get_receipt` · `verify_receipt` · `get_policy` — each carries a title, a plain
 description, a described argument schema, and read/write annotations.
 
 Sold by 2351485 ALBERTA INC. (AIMLDS) · Contact: info@pipavia.com
