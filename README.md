@@ -27,6 +27,18 @@ Chain: [Trusting the Router: How Conduit Secures Agent Spend (A Codetopo Teardow
 - **Release log:** [pipavia.com/releases](https://pipavia.com/releases)
 - **Verify a receipt:** [router.pipavia.com/verify](https://router.pipavia.com/verify)
 
+## Listed on
+
+- [Official MCP Registry](https://regi<MASKED_USER_ID_001>y.modelcontextprotocol.io) - `org.aimlds/conduit-router`, v1.6.0 (the record every other directory ingests)
+- [DevHunt](https://devhunt.org/tool/conduit-router)
+- [Serverdex](https://serverdex.io/server/org-aimlds-conduit-router) - claimed by the publisher, Grade A
+- [Glama](https://glama.ai/mcp/connectors/org.aimlds/conduit-router) - ownership verified, Healthy
+- [MCP Field](https://mcpfield.com/en/servers/org-aimlds-conduit-router)
+- [Sourceweft](https://sourceweft.com/mcp/org.aimlds%2Fconduit-router)
+- [mcptry](https://mcptry.com/servers/org.aimlds/conduit-router) - security check A 100/100
+- [Electra Index](https://electraindex.com/mcp/conduit-router-governed-mcp-routing)
+- [MCP Toplist](https://mcptoplist.com/server/org.aimlds%2Fconduit-router)
+
 Tools (7): `route_chat` · `route_and_prove` · `list_models` · `get_usage` ·
 `get_receipt` · `verify_receipt` · `get_policy` — each carries a title, a plain
 description, a described argument schema, and read/write annotations.
