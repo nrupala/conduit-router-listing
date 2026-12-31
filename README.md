@@ -1,6 +1,7 @@
 # Conduit Router — Governed MCP Routing
 
 [![mcptry](https://mcptry.com/badge/org.aimlds/conduit-router)](https://mcptry.com/servers/org.aimlds/conduit-router)
+[![nrupala/conduit-router-listing MCP server](https://glama.ai/mcp/servers/nrupala/conduit-router-listing/badges/score.svg)](https://glama.ai/mcp/servers/nrupala/conduit-router-listing)
 
 **The public listing face of the Conduit Router.** The Router's source is
 proprietary and lives in a private repository; this repo is its public
